@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thirtysonic — Gothic Fashion & Trendy Shirts</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cart.css">
+<link rel="stylesheet" href="enhance.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">THIRTYSONIC</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#showcase">Showcase</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="cart-toggle" class="cart-toggle" aria-label="Open cart">CART <span id="cart-count">0</span></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="cart-overlay" class="cart-overlay"></div>
+<aside id="cart-panel" class="cart-panel" aria-hidden="true">
+  <div class="cart-panel-head">
+    <h3>Your Cart</h3>
+    <button id="cart-close" aria-label="Close cart">&times;</button>
+  </div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-panel-footer">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cart-total">₹0</span>
+    </div>
+    <button id="cart-checkout" class="btn btn-primary cart-checkout-btn">Buy Now via WhatsApp</button>
+  </div>
+</aside>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>NEW DROP — GRADIENT WINGS TEE</span>
+    <span>·</span>
+    <span>FREE LOCAL PICKUP IN PHAGWARA</span>
+    <span>·</span>
+    <span>ONE OF ONE — WHEN IT'S GONE, IT'S GONE</span>
+    <span>·</span>
+    <span>NEW DROP — GRADIENT WINGS TEE</span>
+    <span>·</span>
+    <span>FREE LOCAL PICKUP IN PHAGWARA</span>
+    <span>·</span>
+    <span>ONE OF ONE — WHEN IT'S GONE, IT'S GONE</span>
+    <span>·</span>
+  </div>
+</div>
+
+<section id="home" class="hero-section">
+  <canvas id="ember-canvas" class="ember-canvas" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero-content">
+      <h1>Welcome to <span class="highlight">Thirtysonic</span></h1>
+      <p>Your destination for Gothic fashion, trendy shirts, waffle tees, and unique printed shirts in Phagwara, Punjab.</p>
+      <a href="#products" class="btn btn-primary">Shop Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="assets/gradient-wings-tee.png" alt="Gradient Wings Tee — featured Thirtysonic product">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about-section reveal">
+  <div class="container">
+    <h2>About <span class="highlight">Thirtysonic</span></h2>
+    <p>Thirtysonic is a curated thrift store located in the heart of Phagwara, Punjab. We bring you the latest in Gothic fashion, with a special focus on trendy shirts, comfortable waffle t-shirts, and eye-catching printed shirts. Our mission is to provide unique styles that express your individuality.</p>
+  </div>
+</section>
+
+<section id="products" class="products-section reveal">
+  <div class="container">
+    <h2>Our <span class="highlight">Products</span></h2>
+    <div class="product-grid" id="product-grid">
+      <!-- Product cards are rendered here by cart.js from the PRODUCTS list -->
+    </div>
+  </div>
+</section>
+
+<section id="showcase" class="video-showcase-section">
+  <div class="video-overlay"></div>
+  <!-- Optional: add a video file to assets/ and uncomment the line below for a moving background -->
+  <!-- <video id="bg-video" autoplay muted loop playsinline><source src="assets/showcase.mp4" type="video/mp4"></video> -->
+  <div class="video-content">
+    <h2>Built for the <span class="highlight">Night Shift</span></h2>
+    <p>Every piece hand-picked. No two racks alike.</p>
+    <a href="#products" class="btn btn-secondary">Browse the Rack</a>
+  </div>
+</section>
+
+<section id="contact" class="contact-section reveal">
+  <div class="container">
+    <h2>Get in <span class="highlight">Touch</span></h2>
+    <p class="location">Visit us in Phagwara, Punjab</p>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/sonic12316/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="2" width="20" height="20" rx="5"/>
+          <circle cx="12" cy="12" r="4.2"/>
+          <circle cx="17.4" cy="6.6" r="1"/>
+        </svg>
+      </a>
+    </div>
+
+    <p class="contact-details">
+      Email: <a href="mailto:hello@thirtysonic.com">hello@thirtysonic.com</a><br>
+      Phone: <a href="tel:+91XXXXXXXXXX">+91 XXXXX-XXXXX</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Thirtysonic. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="cart.js"></script>
+<script src="enhance.js"></script>
+</body>
+</html>
